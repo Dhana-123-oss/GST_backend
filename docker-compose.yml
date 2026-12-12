@@ -1,0 +1,6 @@
+services:
+  kirubagst.api:
+    image: ${DOCKER_REGISTRY-}kirubagstapi
+    build:
+      context: .
+      dockerfile: KirubaGST.Api/Dockerfile

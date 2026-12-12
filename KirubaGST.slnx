@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="KirubaGST.Api/KirubaGST.Api.csproj" />
+  <Project Path="KirubaGST.Domain/KirubaGST.Domain.csproj" />
+  <Project Path="KirubaGST.Infrastructure/KirubaGST.Infrastructure.csproj" />
+  <Project Path="KirubaGST.Tests/KirubaGST.Tests.csproj" />
+</Solution>
